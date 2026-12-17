@@ -1,5 +1,6 @@
 ---
 layout: default
+title: Further Info
 ---
 
 # Further Info
