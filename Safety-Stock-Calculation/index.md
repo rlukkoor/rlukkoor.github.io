@@ -5,7 +5,7 @@ title: Safety Stock Calculation Project
 
 # Safety Stock Calculation Project
 
-***OM 620 — California State University San Marcos | Fall 2026***
+***OM 620 - California State University San Marcos - Fall 2026***
 
 ## Project Overview
 
