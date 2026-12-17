@@ -73,3 +73,4 @@ loss and correlating deforestation rates with Brazilian policy changes.
 ### OTHER PROJECTS
 * [Further Info](https://rlukkoor.github.io/further_info)
 * [Safety Stock Calculation Project](https://rlukkoor.github.io/safety-stock-calculation)
+* [Transportation Cost Estimation and Forecasting](https://rlukkoor.github.io/transportation-cost-estimation-and-forecasting)
