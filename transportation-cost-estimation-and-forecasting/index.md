@@ -49,7 +49,7 @@ Over time, as more shipment and invoice data becomes available, Ralphs can use s
 
 ### Storyboard
 
-![Original Assignment 1 storyboard]({{ '/storytelling/storyboard.png' | relative_url | replace: ' ', '%20' }})
+![Original Assignment 1 storyboard](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/storytelling/storyboard.png)
 
 My storyboard shows the three steps of the proposed solution and how the cost estimation formula can be improved over time.
 
@@ -63,11 +63,11 @@ My storyboard shows the three steps of the proposed solution and how the cost es
 
 My goal was to help Ralphs estimate outstanding expenses more accurately. The shipment cost estimation formula was a proposed solution, but I didn't actually implement it.
 
-[View the complete Assignment 1 PDF]({{ '/storytelling/OMS 621 Assignment 1.pdf' | relative_url | replace: ' ', '%20' }})
+[View the complete Assignment 1 PDF](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/storytelling/OMS%20621%20Assignment%201.pdf)
 
 ## Assignment 2 — Exploratory Data Analysis
 
-[View the Python exploratory analysis notebook](https://github.com/rlukkoor/transportation-cost-estimation-and-forecasting/blob/HEAD/notebooks/assignment_2.ipynb)
+[View the Python exploratory analysis notebook](https://github.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/blob/HEAD/notebooks/assignment_2.ipynb)
 
 ### Data Expectations and Analytical Approach
 
@@ -77,35 +77,35 @@ Instead, I focused on shipment volumes, invoicing delays, and historical cost pa
 
 ### Shipment Volume by Manufacturing Site and Mode
 
-![Transportation tasks by manufacturing site]({{ '/plots/site_count.png' | relative_url | replace: ' ', '%20' }})
+![Transportation tasks by manufacturing site](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/site_count.png)
 
 US77 had over 100,000 transportation tasks, more than any other site. This was also the case in all three regions.
 
-![Transportation tasks by mode]({{ '/plots/transport_mode_count.png' | relative_url | replace: ' ', '%20' }})
+![Transportation tasks by mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/transport_mode_count.png)
 
 Less Than Truckload was the most commonly used transportation mode.
 
 ### Invoicing Delay Distributions
 
-![Invoicing delay histograms by region]({{ '/plots/invoice_delay_by_region_hist.png' | relative_url | replace: ' ', '%20' }})
+![Invoicing delay histograms by region](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/invoice_delay_by_region_hist.png)
 
 Most delays were under 40 days across regions and sites. AMER had considerably more records than the other regions, so I also used density plots to compare the distributions.
 
 ### Relationship Between Delay and Invoice Amount
 
-![Average invoice amount and delay by manufacturing site]({{ '/plots/manufacturing_site_vs_avg_invoice_amount.png' | relative_url | replace: ' ', '%20' }})
+![Average invoice amount and delay by manufacturing site](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/manufacturing_site_vs_avg_invoice_amount.png)
 
 CH22, NL6F, and TH2E had higher average delays and invoice amounts than US62 and US77. The differences between regions were less noticeable. These averages do not necessarily mean that longer delays cause higher invoice amounts.
 
 ### Delay by Transportation Mode
 
-![Delay distributions by transportation mode]({{ '/plots/delay_by_mode.png' | relative_url | replace: ' ', '%20' }})
+![Delay distributions by transportation mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/delay_by_mode.png)
 
 Less Than Container Load had a median delay of around 60 days, compared to around 30 days for Full Container Load. Container shipments also had more variation in delays, while expedited air and parcel shipments generally had shorter delays. I used boxplots to make these differences easier to compare.
 
 ### Historical Transportation Cost Patterns
 
-![Monthly invoice amounts by shipping month and transportation mode]({{ '/plots/shipping_month_vs_total_invoice_amount_by_mode.png' | relative_url | replace: ' ', '%20' }})
+![Monthly invoice amounts by shipping month and transportation mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/shipping_month_vs_total_invoice_amount_by_mode.png)
 
 Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the site-level and regional analyses. In Assignment 3, I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not necessarily confirm this.
 
@@ -113,7 +113,7 @@ Additional visualizations are available in the `plots` folder.
 
 ## Assignment 3 — Power BI Dashboard
 
-[Download the Power BI dashboard]({{ '/pbi/Assignment_3.pbix' | relative_url | replace: ' ', '%20' }})
+[Download the Power BI dashboard](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Assignment_3.pbix)
 
 For Assignment 3, I built a Power BI dashboard using the transportation invoice, manufacturing site, and division datasets. I cleaned the data in Power Query, connected the three tables, and used DAX to calculate invoicing delay in days.
 
@@ -123,7 +123,7 @@ This page shows transportation costs and average delays by city, along with a br
 
 | All years | 2024 selected |
 | --- | --- |
-| [![All years]({{ '/pbi/Power BI Final Screenshots/overview.png' | relative_url | replace: ' ', '%20' }})]({{ '/pbi/Power BI Final Screenshots/overview.png' | relative_url | replace: ' ', '%20' }}) | [![2024 selected]({{ '/pbi/Power BI Final Screenshots/overview_filtered.png' | relative_url | replace: ' ', '%20' }})]({{ '/pbi/Power BI Final Screenshots/overview_filtered.png' | relative_url | replace: ' ', '%20' }}) |
+| [![All years](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/overview.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/overview.png) | [![2024 selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/overview_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/overview_filtered.png) |
 
 The screenshots show how selecting 2024 changes the results.
 
@@ -133,7 +133,7 @@ I used a bar chart with error bars (±1 standard deviation) and histograms with 
 
 | All cities | Cincinnati selected |
 | --- | --- |
-| [![All cities]({{ '/pbi/Power BI Final Screenshots/delay_analysis.png' | relative_url | replace: ' ', '%20' }})]({{ '/pbi/Power BI Final Screenshots/delay_analysis.png' | relative_url | replace: ' ', '%20' }}) | [![Cincinnati selected]({{ '/pbi/Power BI Final Screenshots/delay_analysis_filtered.png' | relative_url | replace: ' ', '%20' }})]({{ '/pbi/Power BI Final Screenshots/delay_analysis_filtered.png' | relative_url | replace: ' ', '%20' }}) |
+| [![All cities](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/delay_analysis.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/delay_analysis.png) | [![Cincinnati selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/delay_analysis_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/delay_analysis_filtered.png) |
 
 Here, I selected Cincinnati to show how the delay analysis changes for a specific city.
 
@@ -145,7 +145,7 @@ One important difference is that I grouped costs by **shipping date** in Assignm
 
 | All modes | Less Than Truckload selected |
 | --- | --- |
-| [![All modes]({{ '/pbi/Power BI Final Screenshots/forecasting_by_mode.png' | relative_url | replace: ' ', '%20' }})]({{ '/pbi/Power BI Final Screenshots/forecasting_by_mode.png' | relative_url | replace: ' ', '%20' }}) | [![Less Than Truckload selected]({{ '/pbi/Power BI Final Screenshots/forecasting_by_mode_filtered.png' | relative_url | replace: ' ', '%20' }})]({{ '/pbi/Power BI Final Screenshots/forecasting_by_mode_filtered.png' | relative_url | replace: ' ', '%20' }}) |
+| [![All modes](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode.png) | [![Less Than Truckload selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode_filtered.png) |
 
 Selecting Less Than Truckload allows me to view the forecast for that mode alone.
 
@@ -153,7 +153,7 @@ Selecting Less Than Truckload allows me to view the forecast for that mode alone
 
 This page includes the project overview, data sources, and definitions. It can be accessed using the information button on any of the other three pages.
 
-![Data, Terms, and Definitions]({{ '/pbi/Power BI Final Screenshots/data_terms_definitions.png' | relative_url | replace: ' ', '%20' }})
+![Data, Terms, and Definitions](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/data_terms_definitions.png)
 
 ## Conclusions and Recommendations
 
@@ -163,7 +163,7 @@ If more shipment details and estimated costs become available, the next step wou
 
 ## How to Use the Project
 
-[View or download the GitHub repository](https://github.com/rlukkoor/transportation-cost-estimation-and-forecasting), keeping the existing folder structure intact.
+[View or download the GitHub repository](https://github.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting), keeping the existing folder structure intact.
 
 **Python:** Open `notebooks/assignment_2.ipynb` in Jupyter, install the required libraries, and run the cells in order from the `notebooks` directory.
 
