@@ -15,8 +15,6 @@ This project combines Assignments 1 and 2 and covers data cleaning, exploratory 
 
 **Tools Used:** Python, Jupyter Notebook, Pandas, NumPy, and SciPy.
 
-[View Project Repository on GitHub](https://github.com/rlukkoor/Safety-Stock-Calculation)
-
 ## 1. Data Cleaning and Standardization
 
 I inspected the original transaction data and addressed several data quality issues, including unusually large lead times, negative order quantities and unit prices, and missing categorical values.
