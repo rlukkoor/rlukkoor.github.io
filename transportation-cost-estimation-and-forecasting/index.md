@@ -62,11 +62,7 @@ My storyboard shows the three steps of the proposed solution and how the cost es
 
 My goal was to help Ralphs estimate outstanding expenses more accurately. The shipment cost estimation formula was a proposed solution, but I didn't actually implement it.
 
-[View the complete Assignment 1 PDF](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/storytelling/OMS%20621%20Assignment%201.pdf)
-
 ## Assignment 2 — Exploratory Data Analysis
-
-[View the Python exploratory analysis notebook](https://github.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/blob/HEAD/notebooks/assignment_2.ipynb)
 
 ### Data Expectations and Analytical Approach
 
@@ -111,8 +107,6 @@ Grouping invoice amounts by shipping month made it easier to identify seasonal p
 Additional visualizations are available in the ```plots``` folder.
 
 ## Assignment 3 — Power BI Dashboard
-
-[Download the Power BI dashboard](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Assignment_3.pbix)
 
 For Assignment 3, I built a Power BI dashboard using the transportation invoice, manufacturing site, and division datasets. I cleaned the data in Power Query, connected the three tables, and used DAX to calculate invoicing delay in days.
 
