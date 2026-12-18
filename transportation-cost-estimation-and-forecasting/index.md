@@ -48,7 +48,7 @@ Over time, as more shipment and invoice data becomes available, Ralphs can use s
 
 ### Storyboard
 
-![Original Assignment 1 storyboard](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/storytelling/storyboard.png)
+![Original Assignment 1 storyboard](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/storytelling/storyboard.png)
 
 My storyboard shows the three steps of the proposed solution and how the cost estimation formula can be improved over time.
 
@@ -72,35 +72,35 @@ Instead, I focused on shipment volumes, invoicing delays, and historical cost pa
 
 ### Shipment Volume by Manufacturing Site and Mode
 
-![Transportation tasks by manufacturing site](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/site_count.png)
+![Transportation tasks by manufacturing site](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/plots/site_count.png)
 
 US77 had over 100,000 transportation tasks, more than any other site. This was also the case in all three regions.
 
-![Transportation tasks by mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/transport_mode_count.png)
+![Transportation tasks by mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/plots/transport_mode_count.png)
 
 Less Than Truckload was the most commonly used transportation mode.
 
 ### Invoicing Delay Distributions
 
-![Invoicing delay histograms by region](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/invoice_delay_by_region_hist.png)
+![Invoicing delay histograms by region](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/plots/invoice_delay_by_region_hist.png)
 
 Most delays were under 40 days across regions and sites. AMER had considerably more records than the other regions, so I also used density plots to compare the distributions.
 
 ### Relationship Between Delay and Invoice Amount
 
-![Average invoice amount and delay by manufacturing site](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/manufacturing_site_vs_avg_invoice_amount.png)
+![Average invoice amount and delay by manufacturing site](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/plots/manufacturing_site_vs_avg_invoice_amount.png)
 
 CH22, NL6F, and TH2E had higher average delays and invoice amounts than US62 and US77. The differences between regions were less noticeable. These averages do not necessarily mean that longer delays cause higher invoice amounts.
 
 ### Delay by Transportation Mode
 
-![Delay distributions by transportation mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/delay_by_mode.png)
+![Delay distributions by transportation mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/plots/delay_by_mode.png)
 
 Less Than Container Load had a median delay of around 60 days, compared to around 30 days for Full Container Load. Container shipments also had more variation in delays, while expedited air and parcel shipments generally had shorter delays. I used boxplots to make these differences easier to compare.
 
 ### Historical Transportation Cost Patterns
 
-![Monthly invoice amounts by shipping month and transportation mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/plots/shipping_month_vs_total_invoice_amount_by_mode.png)
+![Monthly invoice amounts by shipping month and transportation mode](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/plots/shipping_month_vs_total_invoice_amount_by_mode.png)
 
 Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the site-level and regional analyses. In Assignment 3, I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not necessarily confirm this.
 
@@ -116,7 +116,7 @@ This page shows transportation costs and average delays by city, along with a br
 
 | All years | 2024 selected |
 | --- | --- |
-| [![All years](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/overview.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/overview.png) | [![2024 selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/overview_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/overview_filtered.png) |
+| [![All years](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/overview.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/overview.png) | [![2024 selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/overview_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/overview_filtered.png) |
 
 The screenshots show how selecting 2024 changes the results.
 
@@ -126,7 +126,7 @@ I used a bar chart with error bars (±1 standard deviation) and histograms with 
 
 | All cities | Cincinnati selected |
 | --- | --- |
-| [![All cities](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/delay_analysis.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/delay_analysis.png) | [![Cincinnati selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/delay_analysis_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/delay_analysis_filtered.png) |
+| [![All cities](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/delay_analysis.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/delay_analysis.png) | [![Cincinnati selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/delay_analysis_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/delay_analysis_filtered.png) |
 
 Here, I selected Cincinnati to show how the delay analysis changes for a specific city.
 
@@ -138,7 +138,7 @@ One important difference is that I grouped costs by **shipping date** in Assignm
 
 | All modes | Less Than Truckload selected |
 | --- | --- |
-| [![All modes](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode.png) | [![Less Than Truckload selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode_filtered.png) |
+| [![All modes](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode.png) | [![Less Than Truckload selected](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode_filtered.png)](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/forecasting_by_mode_filtered.png) |
 
 Selecting Less Than Truckload allows me to view the forecast for that mode alone.
 
@@ -146,7 +146,7 @@ Selecting Less Than Truckload allows me to view the forecast for that mode alone
 
 This page includes the project overview, data sources, and definitions. It can be accessed using the information button on any of the other three pages.
 
-![Data, Terms, and Definitions](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/HEAD/pbi/Power%20BI%20Final%20Screenshots/data_terms_definitions.png)
+![Data, Terms, and Definitions](https://raw.githubusercontent.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting/main/pbi/Power%20BI%20Final%20Screenshots/data_terms_definitions.png)
 
 ## Conclusions and Recommendations
 
