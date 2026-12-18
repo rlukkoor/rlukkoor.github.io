@@ -72,5 +72,5 @@ and simplify performance and efficiency analysis of internal data structures
 - TripleTen: Certificate in Business Intelligence Analytics, Jun. 2024
 - University of Michigan: Certificate in Applied Data Science with Python, Sep. 2021
 
-### OTHER
+### OTHER PROJECTS
 * [Further Info](https://rlukkoor.github.io/further_info)
