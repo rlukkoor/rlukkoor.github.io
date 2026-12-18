@@ -19,7 +19,7 @@ This project combines Assignments 1 and 2 and covers data cleaning, exploratory 
 
 ## 1. Data Cleaning and Standardization
 
-We inspected the original transaction data and addressed several data quality issues, including unusually large lead times, negative order quantities and unit prices, and missing categorical values.
+I inspected the original transaction data and addressed several data quality issues, including unusually large lead times, negative order quantities and unit prices, and missing categorical values.
 
 ![Lead time anomalies and corrections](https://raw.githubusercontent.com/rlukkoor/Safety-Stock-Calculation/main/images/SSC_01_Lead_Time.png)
 
@@ -29,19 +29,19 @@ We inspected the original transaction data and addressed several data quality is
 
 ![Negative and missing value corrections](https://raw.githubusercontent.com/rlukkoor/Safety-Stock-Calculation/main/images/SSC_02_Data_Cleaning_3.png)
 
-We also extracted country information from the manufacturing site identifiers.
+I also extracted country information from the manufacturing site identifiers.
 
 ![Country extraction from manufacturing site identifiers](https://raw.githubusercontent.com/rlukkoor/Safety-Stock-Calculation/main/images/SSC_03_Country_Extraction.png)
 
 ## 2. Inventory Filtering and Exploratory Analysis
 
-We filtered the transaction data to focus on Make-to-Stock (MTS) inventory with known SKU numbers.
+I filtered the transaction data to focus on Make-to-Stock (MTS) inventory with known SKU numbers.
 
 ![Filtering for Make-to-Stock inventory with known SKUs](https://raw.githubusercontent.com/rlukkoor/Safety-Stock-Calculation/main/images/SSC_04_Inventory_Filtering.png)
 
 The filtered dataset contained 486 unique SKUs, 19 distinct manufacturing site values, and 55 distinct division values.
 
-We also identified the top and bottom 10 transactions by order quantity and total sales value.
+I also identified the top and bottom 10 transactions by order quantity and total sales value.
 
 ![Exploratory analysis of transactions by total sales value](https://raw.githubusercontent.com/rlukkoor/Safety-Stock-Calculation/main/images/SSC_05_Exploratory_Analysis_1.png)
 
@@ -49,25 +49,25 @@ We also identified the top and bottom 10 transactions by order quantity and tota
 
 ## 3. SKU-Level Data Transformation
 
-We transformed the transaction-level data into SKU-level data using `groupby()` and `agg()`.
+I transformed the transaction-level data into SKU-level data using `groupby()` and `agg()`.
 
-For each SKU, we calculated several statistics, including the average order quantity, standard deviation of order quantity, and average lead time. These statistics were used in the subsequent safety stock calculations.
+For each SKU, I calculated several statistics, including the average order quantity, standard deviation of order quantity, and average lead time. These statistics were used in the subsequent safety stock calculations.
 
 ![Aggregation of transaction data into SKU-level statistics](https://raw.githubusercontent.com/rlukkoor/Safety-Stock-Calculation/main/images/SSC_06_SKU_Transformation.png)
 
 ## 4. Parametric Safety Stock Calculation
 
-We calculated safety stock requirements for each of the 486 SKUs at service levels of 75%, 90%, and 95%.
+I calculated safety stock requirements for each of the 486 SKUs at service levels of 75%, 90%, and 95%.
 
 ![Parametric safety stock calculation at three service levels](https://raw.githubusercontent.com/rlukkoor/Safety-Stock-Calculation/main/images/SSC_07_Parametric_Safety_Stock.png)
 
-We then identified the SKUs with the largest and smallest safety stock requirements, along with the average safety stock across all SKUs at the 95% service level.
+I then identified the SKUs with the largest and smallest safety stock requirements, along with the average safety stock across all SKUs at the 95% service level.
 
 ## 5. Non-Parametric Safety Stock Calculation
 
-We explored an alternative approach that does not assume normally distributed demand.
+I explored an alternative approach that does not assume normally distributed demand.
 
-Using `mquantiles()` from the SciPy library, we calculated the 95th percentile of historical order quantities for each SKU and used it to estimate safety stock.
+Using `mquantiles()` from the SciPy library, I calculated the 95th percentile of historical order quantities for each SKU and used it to estimate safety stock.
 
 ![Non-parametric safety stock calculation using empirical quantiles](https://raw.githubusercontent.com/rlukkoor/Safety-Stock-Calculation/main/images/SSC_08_Nonparametric_Safety_Stock.png)
 
