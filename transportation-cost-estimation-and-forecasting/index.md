@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Transportation Cost Estimation and Forecasting
-description: OM 621 course project — storytelling, exploratory data analysis, and Power BI forecasting
 ---
 
 # Transportation Cost Estimation and Forecasting
@@ -161,13 +160,11 @@ Based on my analysis, I would recommend accounting for longer invoicing delays w
 
 If more shipment details and estimated costs become available, the next step would be to develop and test the estimation formula proposed in Assignment 1.
 
-## How to Use the Project
+## Project Repository
+
+The complete project, including the original case study and storyboard, Python notebook, datasets, analytical visualizations, interactive Power BI dashboard, and supporting documentation, is available in the standalone GitHub repository.
 
 [View or download the GitHub repository](https://github.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting), keeping the existing folder structure intact.
-
-**Python:** Open `notebooks/assignment_2.ipynb` in Jupyter, install the required libraries, and run the cells in order from the `notebooks` directory.
-
-**Power BI:** Open `pbi/Assignment_3.pbix` in Power BI Desktop on Windows. The dashboard contains imported data and can be explored without refreshing. To refresh, use **Transform Data → Data Source Settings → Change Source** to reconnect the three CSV files in `data/Assignment_3/`.
 
 ## Tools Used
 
