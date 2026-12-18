@@ -104,7 +104,7 @@ Less Than Container Load had a median delay of around 60 days, compared to aroun
 
 Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the site-level and regional analyses. In Assignment 3, I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not necessarily confirm this.
 
-Additional visualizations are available in the ```plots``` folder.
+Additional visualizations are available in the `plots` folder.
 
 ## Assignment 3 — Power BI Dashboard
 
@@ -158,7 +158,7 @@ If more shipment details and estimated costs become available, the next step wou
 
 The complete project, including the original case study and storyboard, Python notebook, datasets, analytical visualizations, interactive Power BI dashboard, and supporting documentation, is available in the standalone GitHub repository.
 
-[View or download the GitHub repository](https://github.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting), keeping the existing folder structure intact.
+[Transportation Cost Estimation and Forecasting Project — GitHub](https://github.com/rlukkoor/Transportation-Cost-Estimation-and-Forecasting)
 
 ## Tools Used
 
