@@ -23,6 +23,20 @@ title: Rohith Lukkoor Professional Webpage
 Geospatial Analysis
 * Other: Git, Microsoft Office Suite, GDB
 
+### PROJECTS
+1. [Safety Stock Calculation Project](https://rlukkoor.github.io/safety-stock-calculation)
+2. [Transportation Cost Estimation and Forecasting](https://rlukkoor.github.io/transportation-cost-estimation-and-forecasting)
+3. Used Jupyter Notebook to explore how a film’s IMDb rating is influenced by its characteristics, such as
+genre, run time, rating, director, & gross ($)
+4. Created Tableau dashboard that analyzes food delivery data based on customer demographics, including
+marital status, gender, occupation, degree, & monthly income
+5. Designed Tableau dashboard to examine the factors leading to customer returns by date, city, and
+product category, and identify strategies to reduce the volume of returned orders
+6. Built a flood risk model for the Netherlands using satellite elevation data, classifying land into risk tiers
+and identifying the municipalities most exposed to coastal flooding.
+7. Analyzed satellite imagery to map 22 years of Amazon deforestation, quantifying 26,000 km² of forest
+loss and correlating deforestation rates with Brazilian policy changes.
+
 ### EXPERIENCE
 **AI Engineer, CopperCodes, San Marcos, CA, Nov 2025 - May 2026**
 * Developed an intelligent property analysis tool that interprets architectural schematics to identify rooms
@@ -51,18 +65,6 @@ implementation
 and simplify performance and efficiency analysis of internal data structures
 * Compiled comprehensive guide on GDB macros to expedite development process
 
-### PROJECTS
-1. Used Jupyter Notebook to explore how a film’s IMDb rating is influenced by its characteristics, such as
-genre, run time, rating, director, & gross ($)
-2. Created Tableau dashboard that analyzes food delivery data based on customer demographics, including
-marital status, gender, occupation, degree, & monthly income
-3. Designed Tableau dashboard to examine the factors leading to customer returns by date, city, and
-product category, and identify strategies to reduce the volume of returned orders
-4. Built a flood risk model for the Netherlands using satellite elevation data, classifying land into risk tiers
-and identifying the municipalities most exposed to coastal flooding.
-5. Analyzed satellite imagery to map 22 years of Amazon deforestation, quantifying 26,000 km² of forest
-loss and correlating deforestation rates with Brazilian policy changes.
-
 ### EDUCATION
 - California State University, San Marcos; Master of Science (M.S.) in Supply Chain Analytics, Aug. 2027
 - UC Santa Cruz; Bachelor of Science (B.S.) in Computer Science, Dec. 2018
@@ -70,7 +72,5 @@ loss and correlating deforestation rates with Brazilian policy changes.
 - TripleTen: Certificate in Business Intelligence Analytics, Jun. 2024
 - University of Michigan: Certificate in Applied Data Science with Python, Sep. 2021
 
-### OTHER PROJECTS
+### OTHER
 * [Further Info](https://rlukkoor.github.io/further_info)
-* [Safety Stock Calculation Project](https://rlukkoor.github.io/safety-stock-calculation)
-* [Transportation Cost Estimation and Forecasting](https://rlukkoor.github.io/transportation-cost-estimation-and-forecasting)

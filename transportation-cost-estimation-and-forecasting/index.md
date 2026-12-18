@@ -108,7 +108,7 @@ Less Than Container Load had a median delay of around 60 days, compared to aroun
 
 Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the site-level and regional analyses. In Assignment 3, I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not necessarily confirm this.
 
-Additional visualizations are available in the `plots` folder.
+Additional visualizations are available in the ```plots``` folder.
 
 ## Assignment 3 — Power BI Dashboard
 
